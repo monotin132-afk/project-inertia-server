@@ -1,0 +1,13 @@
+{
+  "name": "project-inertia-server",
+  "version": "1.0.0",
+  "description": "Project Inertia — WebSocket Matchmaking & Relay Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js --dev"
+  },
+  "dependencies": {
+    "ws": "^8.19.0"
+  }
+}
